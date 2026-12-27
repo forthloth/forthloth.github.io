@@ -24,7 +24,7 @@ a:hover,a:focus{text-decoration:underline;text-underline-offset:.18em;color:var(
 .publication-entry__body{min-width:0;overflow-wrap:anywhere}
 .publication-entry__title{margin-bottom:.35rem;font-size:1rem;font-weight:600;line-height:1.45}
 .publication-entry__subtitle{margin-bottom:.3rem;color:#555;font-size:.92rem}
-.publication-entry__venue{margin-bottom:.35rem;color:#555;font-size:.85rem;font-weight:600}
+.publication-entry__venue{margin-bottom:.35rem;color:#555;font-size:.85rem;font-weight:600}.venue-flag{display:inline-block;margin-left:.45em;padding:.08em .55em;border-radius:999px;background:#f3e8ff;color:#6d28d9;font-size:.78em;font-weight:700;letter-spacing:.03em;line-height:1.4;vertical-align:.06em;white-space:nowrap}
 .publication-entry__links{margin-bottom:.35rem;font-size:.85rem}
 .publication-entry__summary{margin:0!important;font-size:.9rem!important;line-height:1.55}
 .experience-entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 1.2rem;align-items:start;margin:1.3rem 0 1.7rem}
